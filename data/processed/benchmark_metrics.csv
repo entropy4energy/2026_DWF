@@ -1,0 +1,15 @@
+material,soc_status,method,N_points,RMSE,MAE,NRMSE,R2
+As,noSOC,empirical digitized reference,10,0.23044787,0.21135916,0.11070535,0.88670523
+As,noSOC,elastic-derived Debye,10,0.35781748,0.34504305,0.17189271,0.72685858
+As,noSOC,quasi-harmonic Debye,10,0.75841788,0.67145476,0.364338,-0.22710462
+As,noSOC,harmonic phonon spectrum (isotropic),10,0.23446829,0.21602053,0.11263673,0.88271764
+Sb,noSOC,empirical digitized reference,11,0.67370194,0.53110783,0.22824874,0.58850032
+Sb,noSOC,elastic-derived Debye,11,0.69972005,0.55113684,0.23706362,0.55610265
+Sb,noSOC,quasi-harmonic Debye,11,0.99897857,0.78118179,0.33845176,0.0952132
+Sb,noSOC,harmonic phonon spectrum (isotropic),11,0.11855059,0.10978126,0.04016468,0.98725789
+Bi_noSOC,noSOC,empirical digitized reference,9,0.45714117,0.3812002,0.32089517,0.10275458
+Bi_noSOC,noSOC,elastic-derived Debye,9,0.38711171,0.32036282,0.27173724,0.35659681
+Bi_noSOC,noSOC,quasi-harmonic Debye,9,0.09302506,0.08108905,0.06529994,0.96284558
+Bi_noSOC,noSOC,harmonic phonon spectrum (isotropic),9,0.67189104,0.56565422,0.47164116,-0.93824326
+Bi_SOC,SOC,elastic-derived Debye,9,0.74999063,0.63255364,0.52646401,-1.41502846
+Bi_SOC,SOC,quasi-harmonic Debye,9,0.34609492,0.28443758,0.24294506,0.48571835

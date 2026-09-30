@@ -1,0 +1,23 @@
+# Runtime dependencies for the DWF data package.
+#
+# Version floors, not pins: the scripts format their own output with explicit
+# format strings rather than relying on library defaults, so they are not
+# sensitive to patch releases. numpy >= 2.0 is required: the generators call
+# np.trapezoid, which numpy 1.x does not have.
+#
+# Verified end to end on (fresh checkout, `run_all.py --check` and
+# `--from-raw --check`, every tracked table byte-identical):
+#   Python     3.14.4
+#   numpy      2.5.5
+#   scipy      1.18.1
+#   pandas     3.1.1
+#   matplotlib 3.11.2
+#   seaborn    0.13.2
+# (macOS 27, 2026-11-24.) The PDFs in figures/ were rendered with
+# matplotlib 3.8.2 / numpy 1.26.4 on Python 3.12; see README.md, Scripts.
+
+numpy>=2.0
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13

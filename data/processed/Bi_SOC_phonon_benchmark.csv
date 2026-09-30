@@ -1,0 +1,6 @@
+# NRMSE_definition: range  (RMSE / (max(B_exp) - min(B_exp)))
+method,soc_status,N,RMSE_A2,MAE_A2,NRMSE,R2
+harmonic phonon (isotropic),noSOC,9,0.67189,0.56566,0.47164,-0.93825
+harmonic phonon (isotropic),SOC,9,1.19723,1.01325,0.84041,-5.15408
+elastic-derived Debye,SOC,9,0.74999,0.63256,0.52647,-1.41504
+quasi-harmonic Debye,SOC,9,0.34610,0.28444,0.24295,0.48571

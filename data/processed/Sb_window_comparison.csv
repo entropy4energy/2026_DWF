@@ -1,0 +1,8 @@
+# Sb, Cu K-alpha1, 293 K; reference = neutron-derived B_iso 1.0968 A^2 (Fischer et al. 1978).
+# max |dI/I| over nonzero reflections in each 2theta window; I_rel = reference intensity of that reflection / strongest reference peak.
+treatment,treatment_label,B_model_A2,B_ref_A2,max_abs_dI_over_I_pct_10_100,two_theta_at_max_deg_10_100,I_rel_strongest_ref_pct_10_100,n_reflections_10_100,max_abs_dI_over_I_pct_10_180,two_theta_at_max_deg_10_180,I_rel_strongest_ref_pct_10_180,n_reflections_10_180
+static,no DWF (static),0.0000,1.0968,71.98,99.98,1.83,34,149.00,166.95,3.55,61
+empirical,empirical Debye,0.6733,1.0968,23.29,99.98,1.83,34,42.22,166.95,3.55,61
+elastic,elastic-property-derived Debye,0.6561,1.0968,24.34,99.98,1.83,34,44.27,166.95,3.55,61
+quasi_harmonic,quasi-harmonic Debye,0.4588,1.0968,37.08,99.98,1.83,34,70.01,166.95,3.55,61
+harmonic,harmonic phonon,1.0571,1.0968,1.98,99.98,1.83,34,3.36,166.95,3.55,61

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+.cache/
+.venv/
+.venv-fig/
+
+# Written by scripts/run_all.py; rebuilt on every run.
+/logs/
+# figures/ holds the PDF panels (tracked); scripts write PDF only.
+/figures/**/*.png
+/figures/**/*.svg
+data/processed/*.tex
+data/processed/cross_material_synthesis_summary.md
+
+# Raw AFLOW/VASP outputs, read by run_all.py --from-raw. Not distributed; see
+# README.md (Data).
+/data/dft_raw/
